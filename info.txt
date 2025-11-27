@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-tralalalalalla alan
-=======
 Jakub
->>>>>>> 2a1f5c3 (Moja wersja info.txt)
