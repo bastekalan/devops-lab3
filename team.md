@@ -1,4 +1,4 @@
 # Informacje o członku zespołu
-Imię: Alan
-Nazwisko: Bastek
-Ulubiona technologia: Java
+Imię: Jakub
+Nazwisko: Adamczyk
+Ulubiona technologia: DevOps
